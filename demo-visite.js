@@ -65,7 +65,9 @@
   document.addEventListener('DOMContentLoaded', function () {
     var bar = document.createElement('div');
     bar.style.cssText = 'position:sticky;top:0;z-index:99998;background:#fef3c7;color:#78350f;border-bottom:1px solid #f59e0b;padding:8px 12px;font:14px/1.4 system-ui,sans-serif;text-align:center';
-    bar.innerHTML = 'Visite de démonstration : on peut tout regarder, rien n\'est enregistré. · <a href="' + D.base + '/" style="color:#78350f;font-weight:600">Changer d\'entreprise</a>';
+    var metiers = []; try { metiers = JSON.parse(localStorage.getItem('demo-metiers') || '[]'); } catch (e) {}
+    var pour = metiers.length ? 'Visite pour : <strong>' + metiers.map(function (m) { return m.toLowerCase(); }).join(', ').replace(/[<>&]/g, '') + '</strong>' : 'Visite de démonstration';
+    bar.innerHTML = pour + ' · on peut tout regarder, rien n\'est enregistré. · <a href="' + D.base + '/" style="color:#78350f;font-weight:600">Changer</a>';
     document.body.insertBefore(bar, document.body.firstChild);
   });
 })();
