@@ -128,7 +128,7 @@
  Réglages
             </a>
             <form method="POST" action="/mes-apps-du-batiment-demo/val/deconnexion/">
-                <input type="hidden" name="_token" value="EB9TChQ8hYUQ8aDNizxlsvYRJ4XG1LdVzibKNeo2" autocomplete="off">                <button class="nav-link" type="submit">
+                <input type="hidden" name="_token" value="fmmYeB4rH1VtVIPQfrdetyyTfxaKppN8za0FP0k0" autocomplete="off">                <button class="nav-link" type="submit">
                     <svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,56V200a16,16,0,0,1-16,16H48V40H208A16,16,0,0,1,224,56Z" class="duo"/><path d="M120,216a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H56V208h56A8,8,0,0,1,120,216Zm109.66-93.66-40-40a8,8,0,0,0-11.32,11.32L204.69,120H112a8,8,0,0,0,0,16h92.69l-26.35,26.34a8,8,0,0,0,11.32,11.32l40-40A8,8,0,0,0,229.66,122.34Z"/></svg>
  Se déconnecter
                 </button>
@@ -157,12 +157,12 @@
     </div>
 
             <form method="POST" action="/mes-apps-du-batiment-demo/val/prestations/depuis-mes-devis/" id="harvest" data-only-changed>
-            <input type="hidden" name="_token" value="EB9TChQ8hYUQ8aDNizxlsvYRJ4XG1LdVzibKNeo2" autocomplete="off">            
+            <input type="hidden" name="_token" value="fmmYeB4rH1VtVIPQfrdetyyTfxaKppN8za0FP0k0" autocomplete="off">            
             <button type="submit" class="visually-hidden" tabindex="-1" aria-hidden="true">Ajouter les prestations cochées</button>
             <div class="btn-row" style="margin:0 0 .75rem">
                 <button type="button" class="btn btn-secondary btn-sm" data-check-all="#harvest">Tout cocher</button>
                 <button type="button" class="btn btn-secondary btn-sm" data-check-none="#harvest">Tout décocher</button>
-                <span class="muted small" style="align-self:center">4 prestations trouvées, de la plus fréquente à la moins fréquente.</span>
+                <span class="muted small" style="align-self:center">3 prestations trouvées, de la plus fréquente à la moins fréquente.</span>
             </div>
                         <ul class="list harvest-list">
                                                         <li class="card harvest-item">
@@ -171,7 +171,7 @@
                             <span>
                                 <strong>Déplacement et mise en sécurité</strong>
                                 <span class="amount">120,00 €</span> <span class="muted small">/ Forfait</span>
-                                                                <br><span class="muted small">Dans 1 devis  · dernier le 04/11/2026 · Devis DEV-2026-0001</span>
+                                                                <br><span class="muted small">Dans 1 devis  · dernier le 05/11/2026 · Devis DEV-2026-0001</span>
                                                             </span>
                         </label>
                                                     <details class="small harvest-preview">
@@ -197,8 +197,22 @@ Balisage au sol pendant l&#039;intervention</textarea>
                                                                     </div>
                                 <div class="field">
                                     <label for="harvest-0-category">Catégorie</label>
-                                    <select id="harvest-0-category" name="items[deplacement mise securite][category_id]" data-default="">
+                                    <select id="harvest-0-category" name="items[deplacement mise securite][category_id]" data-default="28">
                                         <option value="">Sans catégorie</option>
+                                                                                    <option value="28" selected>Déplacement, sécurité et accès</option>
+                                                                                    <option value="29" >Entretien et nettoyage</option>
+                                                                                    <option value="30" >Réparations</option>
+                                                                                    <option value="31" >Couverture en tuiles</option>
+                                                                                    <option value="32" >Couverture en ardoise, bac acier et plaques</option>
+                                                                                    <option value="33" >Zinguerie et évacuation des eaux</option>
+                                                                                    <option value="34" >Fenêtres de toit et sorties de toit</option>
+                                                                                    <option value="35" >Isolation de toiture</option>
+                                                                                    <option value="36" >Charpente et support de couverture</option>
+                                                                                    <option value="37" >Cheminée</option>
+                                                                                    <option value="38" >Divers</option>
+                                                                                    <option value="39" >Couverture et habillages en zinc</option>
+                                                                                    <option value="40" >Noues, solins et points d&#039;étanchéité</option>
+                                                                                    <option value="41" >Étanchéité de toits plats</option>
                                                                             </select>
                                 </div>
                                 <div class="field">
@@ -225,7 +239,7 @@ Balisage au sol pendant l&#039;intervention</textarea>
                             <span>
                                 <strong>Gouttière en zinc posée</strong>
                                 <span class="amount">62,00 €</span> <span class="muted small">/ Mètre linéaire</span>
-                                                                <br><span class="muted small">Dans 1 devis  · dernier le 01/12/2026 · Devis DEV-2026-0002</span>
+                                                                <br><span class="muted small">Dans 1 devis  · dernier le 02/12/2026 · Devis DEV-2026-0002</span>
                                                             </span>
                         </label>
                                                     <details class="small harvest-preview">
@@ -251,8 +265,22 @@ Raccordement aux descentes et essai d&#039;écoulement</textarea>
                                                                     </div>
                                 <div class="field">
                                     <label for="harvest-1-category">Catégorie</label>
-                                    <select id="harvest-1-category" name="items[gouttiere zinc posee][category_id]" data-default="">
+                                    <select id="harvest-1-category" name="items[gouttiere zinc posee][category_id]" data-default="33">
                                         <option value="">Sans catégorie</option>
+                                                                                    <option value="28" >Déplacement, sécurité et accès</option>
+                                                                                    <option value="29" >Entretien et nettoyage</option>
+                                                                                    <option value="30" >Réparations</option>
+                                                                                    <option value="31" >Couverture en tuiles</option>
+                                                                                    <option value="32" >Couverture en ardoise, bac acier et plaques</option>
+                                                                                    <option value="33" selected>Zinguerie et évacuation des eaux</option>
+                                                                                    <option value="34" >Fenêtres de toit et sorties de toit</option>
+                                                                                    <option value="35" >Isolation de toiture</option>
+                                                                                    <option value="36" >Charpente et support de couverture</option>
+                                                                                    <option value="37" >Cheminée</option>
+                                                                                    <option value="38" >Divers</option>
+                                                                                    <option value="39" >Couverture et habillages en zinc</option>
+                                                                                    <option value="40" >Noues, solins et points d&#039;étanchéité</option>
+                                                                                    <option value="41" >Étanchéité de toits plats</option>
                                                                             </select>
                                 </div>
                                 <div class="field">
@@ -279,7 +307,7 @@ Raccordement aux descentes et essai d&#039;écoulement</textarea>
                             <span>
                                 <strong>Nettoyage et vérification de la toiture</strong>
                                 <span class="amount">290,00 €</span> <span class="muted small">/ Forfait</span>
-                                                                <br><span class="muted small">Dans 1 devis  · dernier le 21/12/2026 · Devis brouillon</span>
+                                                                <br><span class="muted small">Dans 1 devis  · dernier le 22/12/2026 · Devis brouillon</span>
                                                             </span>
                         </label>
                                                     <details class="small harvest-preview">
@@ -308,8 +336,22 @@ Photos et compte rendu de l&#039;état de la toiture</textarea>
                                                                     </div>
                                 <div class="field">
                                     <label for="harvest-2-category">Catégorie</label>
-                                    <select id="harvest-2-category" name="items[nettoyage verification toiture][category_id]" data-default="">
+                                    <select id="harvest-2-category" name="items[nettoyage verification toiture][category_id]" data-default="29">
                                         <option value="">Sans catégorie</option>
+                                                                                    <option value="28" >Déplacement, sécurité et accès</option>
+                                                                                    <option value="29" selected>Entretien et nettoyage</option>
+                                                                                    <option value="30" >Réparations</option>
+                                                                                    <option value="31" >Couverture en tuiles</option>
+                                                                                    <option value="32" >Couverture en ardoise, bac acier et plaques</option>
+                                                                                    <option value="33" >Zinguerie et évacuation des eaux</option>
+                                                                                    <option value="34" >Fenêtres de toit et sorties de toit</option>
+                                                                                    <option value="35" >Isolation de toiture</option>
+                                                                                    <option value="36" >Charpente et support de couverture</option>
+                                                                                    <option value="37" >Cheminée</option>
+                                                                                    <option value="38" >Divers</option>
+                                                                                    <option value="39" >Couverture et habillages en zinc</option>
+                                                                                    <option value="40" >Noues, solins et points d&#039;étanchéité</option>
+                                                                                    <option value="41" >Étanchéité de toits plats</option>
                                                                             </select>
                                 </div>
                                 <div class="field">
@@ -327,60 +369,6 @@ Photos et compte rendu de l&#039;état de la toiture</textarea>
                         </fieldset>
                         <div class="btn-row harvest-actions">
                             <button type="submit" class="btn btn-secondary btn-sm" formaction="/mes-apps-du-batiment-demo/val/prestations/depuis-mes-devis/retirer/" formnovalidate name="dismiss" value="nettoyage verification toiture"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>
- Retirer de la liste</button>
-                        </div>
-                    </li>
-                                                        <li class="card harvest-item">
-                        <label class="check">
-                            <input type="checkbox" name="take[]" value="remplacement ardoise cassee" data-reveal="harvest-edit-3" >
-                            <span>
-                                <strong>Remplacement d&#039;ardoises cassées</strong>
-                                <span class="amount">18,00 €</span> <span class="muted small">/ Unité</span>
-                                                                <br><span class="muted small">Dans 1 devis  · dernier le 04/11/2026 · Devis DEV-2026-0001</span>
-                                                            </span>
-                        </label>
-                                                    <details class="small harvest-preview">
-                                <summary>Description</summary>
-                                <p class="muted" style="white-space:pre-line;margin:.25rem 0 0">Repérage des ardoises cassées ou glissées
-Dépose des ardoises abîmées sans toucher aux voisines
-Pose d&#039;ardoises neuves de même format, fixées au crochet inox</p>
-                            </details>
-                                                <fieldset class="harvest-edit" id="harvest-edit-3"  hidden disabled >
-                            <legend class="visually-hidden">Modifier « Remplacement d&#039;ardoises cassées » avant de l'enregistrer</legend>
-                            <div class="form-grid cols-2">
-                                <div class="field span-2 ">
-                                    <label for="harvest-3-name">Nom</label>
-                                    <input type="text" id="harvest-3-name" name="items[remplacement ardoise cassee][name]" value="Remplacement d&#039;ardoises cassées" data-default="Remplacement d&#039;ardoises cassées" maxlength="200" required>
-                                                                    </div>
-                                <div class="field span-2 ">
-                                    <label for="harvest-3-description">Description (une étape par ligne)</label>
-                                    <textarea id="harvest-3-description" name="items[remplacement ardoise cassee][description]" rows="4" maxlength="5000" data-default="Repérage des ardoises cassées ou glissées
-Dépose des ardoises abîmées sans toucher aux voisines
-Pose d&#039;ardoises neuves de même format, fixées au crochet inox">Repérage des ardoises cassées ou glissées
-Dépose des ardoises abîmées sans toucher aux voisines
-Pose d&#039;ardoises neuves de même format, fixées au crochet inox</textarea>
-                                                                    </div>
-                                <div class="field">
-                                    <label for="harvest-3-category">Catégorie</label>
-                                    <select id="harvest-3-category" name="items[remplacement ardoise cassee][category_id]" data-default="">
-                                        <option value="">Sans catégorie</option>
-                                                                            </select>
-                                </div>
-                                <div class="field">
-                                    <label for="harvest-3-vat">TVA</label>
-                                    <select id="harvest-3-vat" name="items[remplacement ardoise cassee][vat_rate]" data-default="1000">
-                                        <option value="">Taux par défaut</option>
-                                                                                    <option value="1000" selected>TVA 10 %</option>
-                                                                                    <option value="2000" >TVA 20 %</option>
-                                                                                    <option value="550" >TVA 5,5 %</option>
-                                                                                    <option value="0" >Sans TVA</option>
-                                                                            </select>
-                                </div>
-                            </div>
-                            <p class="muted small" style="margin:.5rem 0 0">Le prix et l'unité restent ceux proposés : ils se changent ensuite dans la bibliothèque.</p>
-                        </fieldset>
-                        <div class="btn-row harvest-actions">
-                            <button type="submit" class="btn btn-secondary btn-sm" formaction="/mes-apps-du-batiment-demo/val/prestations/depuis-mes-devis/retirer/" formnovalidate name="dismiss" value="remplacement ardoise cassee"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></svg>
  Retirer de la liste</button>
                         </div>
                     </li>
@@ -489,7 +477,7 @@ Pose d&#039;ardoises neuves de même format, fixées au crochet inox</textarea>
             <a class="btn btn-secondary" href="/mes-apps-du-batiment-demo/val/reglages/entreprise/"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M230.1,108.76,198.25,90.62c-.64-1.16-1.31-2.29-2-3.41l-.12-36A104.61,104.61,0,0,0,162,32L130,49.89c-1.34,0-2.69,0-4,0L94,32A104.58,104.58,0,0,0,59.89,51.25l-.16,36c-.7,1.12-1.37,2.26-2,3.41l-31.84,18.1a99.15,99.15,0,0,0,0,38.46l31.85,18.14c.64,1.16,1.31,2.29,2,3.41l.12,36A104.61,104.61,0,0,0,94,224l32-17.87c1.34,0,2.69,0,4,0L162,224a104.58,104.58,0,0,0,34.08-19.25l.16-36c.7-1.12,1.37-2.26,2-3.41l31.84-18.1A99.15,99.15,0,0,0,230.1,108.76ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z" class="duo"/><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm109.94-52.79a8,8,0,0,0-3.89-5.4l-29.83-17-.12-33.62a8,8,0,0,0-2.83-6.08,111.91,111.91,0,0,0-36.72-20.67,8,8,0,0,0-6.46.59L128,41.85,97.88,25a8,8,0,0,0-6.47-.6A111.92,111.92,0,0,0,54.73,45.15a8,8,0,0,0-2.83,6.07l-.15,33.65-29.83,17a8,8,0,0,0-3.89,5.4,106.47,106.47,0,0,0,0,41.56,8,8,0,0,0,3.89,5.4l29.83,17,.12,33.63a8,8,0,0,0,2.83,6.08,111.91,111.91,0,0,0,36.72,20.67,8,8,0,0,0,6.46-.59L128,214.15,158.12,231a7.91,7.91,0,0,0,3.9,1,8.09,8.09,0,0,0,2.57-.42,112.1,112.1,0,0,0,36.68-20.73,8,8,0,0,0,2.83-6.07l.15-33.65,29.83-17a8,8,0,0,0,3.89-5.4A106.47,106.47,0,0,0,237.94,107.21Zm-15,34.91-28.57,16.25a8,8,0,0,0-3,3c-.58,1-1.19,2.06-1.81,3.06a7.94,7.94,0,0,0-1.22,4.21l-.15,32.25a95.89,95.89,0,0,1-25.37,14.3L134,199.13a8,8,0,0,0-3.91-1h-.19c-1.21,0-2.43,0-3.64,0a8.1,8.1,0,0,0-4.1,1l-28.84,16.1A96,96,0,0,1,67.88,201l-.11-32.2a8,8,0,0,0-1.22-4.22c-.62-1-1.23-2-1.8-3.06a8.09,8.09,0,0,0-3-3.06l-28.6-16.29a90.49,90.49,0,0,1,0-28.26L61.67,97.63a8,8,0,0,0,3-3c.58-1,1.19-2.06,1.81-3.06a7.94,7.94,0,0,0,1.22-4.21l.15-32.25a95.89,95.89,0,0,1,25.37-14.3L122,56.87a8,8,0,0,0,4.1,1c1.21,0,2.43,0,3.64,0a8,8,0,0,0,4.1-1l28.84-16.1A96,96,0,0,1,188.12,55l.11,32.2a8,8,0,0,0,1.22,4.22c.62,1,1.23,2,1.8,3.06a8.09,8.09,0,0,0,3,3.06l28.6,16.29A90.49,90.49,0,0,1,222.9,142.12Z"/></svg>
  Réglages</a>
             <form method="POST" action="/mes-apps-du-batiment-demo/val/deconnexion/">
-                <input type="hidden" name="_token" value="EB9TChQ8hYUQ8aDNizxlsvYRJ4XG1LdVzibKNeo2" autocomplete="off">                <button class="btn btn-secondary" type="submit"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,56V200a16,16,0,0,1-16,16H48V40H208A16,16,0,0,1,224,56Z" class="duo"/><path d="M120,216a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H56V208h56A8,8,0,0,1,120,216Zm109.66-93.66-40-40a8,8,0,0,0-11.32,11.32L204.69,120H112a8,8,0,0,0,0,16h92.69l-26.35,26.34a8,8,0,0,0,11.32,11.32l40-40A8,8,0,0,0,229.66,122.34Z"/></svg>
+                <input type="hidden" name="_token" value="fmmYeB4rH1VtVIPQfrdetyyTfxaKppN8za0FP0k0" autocomplete="off">                <button class="btn btn-secondary" type="submit"><svg class="icon" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false"><path d="M224,56V200a16,16,0,0,1-16,16H48V40H208A16,16,0,0,1,224,56Z" class="duo"/><path d="M120,216a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H56V208h56A8,8,0,0,1,120,216Zm109.66-93.66-40-40a8,8,0,0,0-11.32,11.32L204.69,120H112a8,8,0,0,0,0,16h92.69l-26.35,26.34a8,8,0,0,0,11.32,11.32l40-40A8,8,0,0,0,229.66,122.34Z"/></svg>
  Se déconnecter</button>
             </form>
         </div>
