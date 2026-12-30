@@ -1,9 +1,5 @@
-# Mes Apps du Bâtiment — visite de démonstration
+# Mes Apps du Bâtiment — ancienne adresse de la visite
 
-Visite en lecture seule de l'application, avec deux entreprises fictives :
-**https://mattviolet91-ops.github.io/mes-apps-du-batiment-demo/**
+La visite de démonstration a déménagé : **https://app-du-bat.github.io/demo/**
 
-On peut parcourir toutes les pages (tableau de bord, clients, devis, factures, planning,
-réglages…). Rien n'est enregistré ni envoyé : ce sont des pages fixes, sans serveur.
-
-Ce dépôt ne contient que ces pages ; le code de l'application n'y est pas.
+Ce dépôt ne contient plus qu'une page qui renvoie chaque ancienne adresse vers la nouvelle.

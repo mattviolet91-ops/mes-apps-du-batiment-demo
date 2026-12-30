@@ -1,10 +1,26 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page non disponible</title><style>
-body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f4f6;color:#111827;display:flex;min-height:100vh;align-items:center;justify-content:center}
-main{max-width:640px;margin:24px;background:#fff;border-radius:16px;padding:32px;box-shadow:0 10px 30px rgba(0,0,0,.08)}h1{margin:0 0 8px;font-size:28px}h2{font-size:19px;margin:22px 0 10px}p{color:#4b5563}
-.m{display:flex;flex-wrap:wrap;gap:10px}.m label{display:flex;align-items:center;gap:8px;padding:10px 14px;border:2px solid #d1d5db;border-radius:999px;cursor:pointer;user-select:none;font-weight:500}
-.m input{width:18px;height:18px;accent-color:#1d4ed8}.m label:has(input:checked){border-color:#1d4ed8;background:#eff6ff;color:#1d4ed8}
-.c{display:block;margin:14px 0;padding:16px 18px;border:2px solid #1d4ed8;border-radius:12px;color:#1d4ed8;text-decoration:none;background:#fff;font:inherit;width:100%;text-align:left;cursor:pointer}.c:hover{background:#eff6ff}.c span{display:block;color:#4b5563;font-size:14px}
-.go{background:#1d4ed8;color:#fff;text-align:center;font-weight:600}.go:hover{background:#1e40af}.go:disabled{background:#9ca3af;border-color:#9ca3af;cursor:not-allowed}
-.hint{min-height:1.5em;color:#1d4ed8;font-size:14px}small{display:block;margin-top:20px;color:#6b7280}</style></head><body><main><script>(function(){var m=location.pathname.match(/^(.*\/)q-[a-z0-9]+\/?$/);if(m){location.replace(m[1]);}})();</script><h1>Page non disponible</h1>
-<p>Cette page n'est pas incluse dans la visite de démonstration (par exemple une recherche ou une page qui demande d'enregistrer quelque chose).</p>
-<a class="c" href="javascript:history.back()"><strong>Revenir en arrière</strong></a><a class="c" href="/mes-apps-du-batiment-demo/"><strong>Accueil de la visite</strong></a></main></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mes Apps du Bâtiment — nouvelle adresse</title>
+<link rel="canonical" href="https://app-du-bat.github.io/">
+<script>
+// Ancienne adresse de la visite : chaque page renvoie vers la même page à la nouvelle adresse.
+(function () {
+  var p = location.pathname.replace(/^\/mes-apps-du-batiment-demo/, '') || '/';
+  var t = /^\/vente(\/|$)/.test(p) ? '/' : '/demo' + p;
+  location.replace('https://app-du-bat.github.io' + t + location.search + location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="1; url=https://app-du-bat.github.io/demo/">
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font:17px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f4f6;color:#111827}main{margin:24px;padding:28px;background:#fff;border-radius:16px;max-width:520px;box-shadow:0 10px 30px rgba(0,0,0,.08)}a{color:#1d4ed8;font-weight:600}</style>
+</head>
+<body>
+<main>
+<h1 style="margin:0 0 8px;font-size:24px">La visite a déménagé</h1>
+<p>Vous allez être redirigé. Sinon, touchez ce lien :<br><a href="https://app-du-bat.github.io/demo/">https://app-du-bat.github.io/demo/</a></p>
+</main>
+</body>
+</html>
